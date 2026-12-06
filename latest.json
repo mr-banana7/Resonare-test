@@ -1,8 +1,9 @@
 {
- "version": "0.54.1",
+ "version": "0.55",
  "notes": [
-  "Prova dell’aggiornamento dall’app: cambia solo il numero di versione",
-  "I progressi restano"
+  "Barra in basso e spazio in alto adattati alle barre del telefono",
+  "Stelle in pixel art: scegli la variante in Impostazioni → Aspetto",
+  "Elenco dei livelli che scorre, con sezioni apribili"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.54.1.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.55.apk"
 }
