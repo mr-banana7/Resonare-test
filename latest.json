@@ -1,9 +1,9 @@
 {
- "version": "0.56",
+ "version": "0.57",
  "notes": [
-  "Vibrazione: nuova, più forte; prova in Impostazioni → Audio e tatto → Prova",
-  "Annulla non fa più scendere il contatore delle mosse",
-  "Barre del telefono, stelle in due varianti, elenco che scorre (dalla 0.55)"
+  "Mosse illimitate: chi finisce il livello prende almeno 1 stella",
+  "Impostazioni → Informazioni → Diagnosi barre: fai uno screenshot e mandalo",
+  "Silenzio che implode; dai pacchetti si torna dritti all'elenco"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.56.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.57.apk"
 }
