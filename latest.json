@@ -1,9 +1,9 @@
 {
- "version": "0.55",
+ "version": "0.56",
  "notes": [
-  "Barra in basso e spazio in alto adattati alle barre del telefono",
-  "Stelle in pixel art: scegli la variante in Impostazioni → Aspetto",
-  "Elenco dei livelli che scorre, con sezioni apribili"
+  "Vibrazione: nuova, più forte; prova in Impostazioni → Audio e tatto → Prova",
+  "Annulla non fa più scendere il contatore delle mosse",
+  "Barre del telefono, stelle in due varianti, elenco che scorre (dalla 0.55)"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.55.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.56.apk"
 }
