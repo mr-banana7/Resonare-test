@@ -1,9 +1,9 @@
 {
- "version": "0.57",
+ "version": "0.58",
  "notes": [
-  "Mosse illimitate: chi finisce il livello prende almeno 1 stella",
-  "Impostazioni → Informazioni → Diagnosi barre: fai uno screenshot e mandalo",
-  "Silenzio che implode; dai pacchetti si torna dritti all'elenco"
+  "Barre di sistema corrette: niente vuoto in alto, pulsanti interi in basso",
+  "Stelle pixel oro ovunque; tasti Indietro tutti uguali",
+  "A fine Guarda torna da sola la barra principale"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.57.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.58.apk"
 }
