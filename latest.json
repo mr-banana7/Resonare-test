@@ -1,8 +1,11 @@
 {
- "version": "0.61",
+ "version": "0.62",
  "notes": [
-  "Stelle un po' più piccole (12 px)",
-  "Capitolo a 7 colonne: quadrati più piccoli, meno righe"
+  "Stella a scintilla sottile",
+  "Guarda e vittoria fino all'uscita delle onde",
+  "Schermata iniziale centrata",
+  "Senza rete: la partita in corso si salva",
+  "Indizi 1 e 2: evidenziano senza oscurare"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.61.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.62.apk"
 }
