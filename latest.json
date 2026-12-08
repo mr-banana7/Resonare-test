@@ -1,9 +1,7 @@
 {
- "version": "0.59",
+ "version": "0.60",
  "notes": [
-  "Tasto Indietro sempre nello stesso punto, in tutte le schermate",
-  "Capitolo in una pagina sola che scorre, senza frecce",
-  "Tolta la riga Diagnosi barre"
+  "Stelle nuove: scintilla a 4 punte, più grandi, in tutto il gioco"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.59.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.60.apk"
 }
