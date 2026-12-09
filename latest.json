@@ -1,9 +1,7 @@
 {
- "version": "0.66",
+ "version": "0.67",
  "notes": [
-  "Partitura che si adatta allo spazio",
-  "Pagina del capitolo: titolo centrato, «?» più piccolo",
-  "Bandierina per il percorso migliore"
+  "Pagina dei pacchetti senza descrizione"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.66.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.67.apk"
 }
