@@ -1,8 +1,8 @@
 {
- "version": "0.64",
+ "version": "0.65",
  "notes": [
-  "Capitolo a 6 colonne, centrato",
-  "Livelli solo col numero dopo Primi passi"
+  "Intestazione più grande, contatori sotto il titolo con spiegazione al tocco",
+  "Una riga al primo livello dei pacchetti"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.64.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.65.apk"
 }
