@@ -1,7 +1,8 @@
 {
- "version": "0.68",
+ "version": "0.69",
  "notes": [
-  "Riga legenda e stelle più in basso nella pagina del capitolo"
+  "Tutorial senza legenda, date corte nella Sfida",
+  "Titoli e sottotitoli dei capitoli sempre tra i tasti"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.68.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.69.apk"
 }
