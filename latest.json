@@ -1,11 +1,7 @@
 {
- "version": "0.62",
+ "version": "0.63",
  "notes": [
-  "Stella a scintilla sottile",
-  "Guarda e vittoria fino all'uscita delle onde",
-  "Schermata iniziale centrata",
-  "Senza rete: la partita in corso si salva",
-  "Indizi 1 e 2: evidenziano senza oscurare"
+  "Testi riscritti in Primi passi n. 7 e n. 8"
  ],
- "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.62.apk"
+ "apk": "https://raw.githubusercontent.com/mr-banana7/Resonare-test/main/apk/Resonare-0.63.apk"
 }
